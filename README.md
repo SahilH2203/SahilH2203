@@ -8,7 +8,7 @@
 
   <img src="https://img.shields.io/badge/Codeforces-Expert-2563EB?style=for-the-badge&logo=codeforces&logoColor=white"/>
   <img src="https://img.shields.io/badge/CodeChef-4%20Star-795548?style=for-the-badge&logo=codechef&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Problems%20Solved-1200%2B-059669?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Problems%20Solved-1500%2B-059669?style=for-the-badge"/>
 
 </div>
 
