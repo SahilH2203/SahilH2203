@@ -140,7 +140,7 @@ Multimodal regression pipeline exploring the integration of satellite imagery an
 | :---: | :---: | :---: |
 | Codeforces | Expert | **1654** |
 | CodeChef | 4 Star | **1827** |
-| Problem Solving | 1200+ Problems | — |
+| Problem Solving | 1500+ Problems | — |
 
 </div>
 
