@@ -144,23 +144,26 @@ Multimodal regression pipeline exploring the integration of satellite imagery an
 
 </div>
 
-## 📊 GitHub Activity
+
+## 🤝 Connect With Me
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SahilH2203&theme=github-compact&hide_border=true&area=true" />
+<a href="https://www.linkedin.com/in/sahil-hussain-53422927b/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://codeforces.com/profile/Sahil_h2203">
+  <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
+</a>
+<a href="https://github.com/SahilH2203">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-</div>
+<br/><br/>
 
-## 🤝 Let's Connect
+**Open to AI/ML, LLM Engineering and Software Engineering opportunities.**
 
-<div align="center">
-
-<!-- Add your LinkedIn and email links here -->
-
-**Open to challenging opportunities in AI/ML and Software Engineering.**
-
-*Always curious. Always learning. Always building.*
+*Interested in building intelligent systems, solving complex problems and collaborating on impactful projects.*
 
 </div>
 
