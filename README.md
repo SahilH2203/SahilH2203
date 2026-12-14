@@ -1,82 +1,167 @@
 
-<h1 align="center">Hi, I'm Sahil Hussain</h1>
+<!-- Profile Banner -->
 
-<h3 align="center">
-AI/ML • LLM Systems • Software Engineering
-</h3>
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=220&section=header&text=Sahil%20Hussain&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%2FML%20%7C%20LLM%20Systems%20%7C%20Software%20Engineering&descSize=17&descAlignY=58" />
+  
+  <h3>Indian Institute of Technology, Roorkee | Class of 2027</h3>
 
-<p align="center">
-Final-year Undergraduate @ IIT Roorkee | Class of 2027
-</p>
+  <img src="https://img.shields.io/badge/Codeforces-Expert-2563EB?style=for-the-badge&logo=codeforces&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CodeChef-4%20Star-795548?style=for-the-badge&logo=codechef&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Problems%20Solved-1200%2B-059669?style=for-the-badge"/>
 
----
+</div>
 
-## About Me
+## 👨‍💻 About Me
 
-I'm a final-year undergraduate at IIT Roorkee, interested in
-building intelligent systems at the intersection of machine
-learning and software engineering.
+I'm a final-year undergraduate at **IIT Roorkee**, passionate about building intelligent systems at the intersection of Artificial Intelligence, Machine Learning and Software Engineering.
 
-- Previously AI/ML Intern at Venture Launcher, working on
-  hybrid retrieval and matchmaking systems.
-- Interested in LLMs, retrieval-augmented generation,
-  recommender systems, deep learning and ML systems.
-- Strong foundation in data structures, algorithms and
-  competitive programming.
-- Open to AI/ML Engineering, Applied AI and Software
-  Engineering opportunities.
+- 🎓 B.Tech, IIT Roorkee — Class of 2027
+- 💼 Former AI/ML Intern at **Venture Launcher**
+- 🧠 Interested in LLMs, RAG, Information Retrieval, Recommender Systems and Deep Learning
+- ⚡ Strong foundation in Data Structures, Algorithms and Competitive Programming
+- 🎯 Focused on building efficient, scalable and reliable AI systems
+- 🤝 Open to AI/ML Engineering, Applied AI and Software Engineering opportunities
 
-## Featured Projects
+## 🚀 Featured Projects
 
-| Project | Description |
-|---------|-------------|
-| Advanced Hybrid RAG System | BM25 and semantic retrieval with PostgreSQL, pgvector, reciprocal rank fusion and cross-encoder reranking. Evaluated on 3,633 documents and 323 queries. |
-| Netflix Recommendation System | GPU-accelerated matrix factorization using PyTorch on 47M+ user-item interactions. |
-| Chromatin Accessibility Prediction | Deep learning for genomic sequence modelling, achieving a median AUC of 0.959. |
-| Deep Learning OCR | Sequence recognition system achieving over 99% sequence-level validation accuracy. |
-| [GNSS Spoof Detection](https://github.com/SahilH2203/GNSS-Spoof-Detection) | Unsupervised anomaly detection using Isolation Forest, LSTM and CNN autoencoders with physics-based features. |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Technical Skills
+### 🧠 Advanced Hybrid RAG System
 
-**Languages**
+An end-to-end retrieval-augmented generation system combining sparse and dense retrieval, rank fusion and cross-encoder reranking.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logoColor=white)
+**Highlights**
+- 3,633 indexed documents
+- 323 held-out evaluation queries
+- MRR@10 of 0.5855
+- Local LLM with citation validation
+
+**Stack:** Python, PostgreSQL, pgvector, PyTorch, Docker, Ollama
+
+[![Repository](https://img.shields.io/badge/View%20Repository-2563EB?style=for-the-badge&logo=github)](https://github.com/SahilH2203/Advanced-RAG-system-with-Hybrid-Retrieval-Reranking)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎬 Netflix Recommendation System
+
+Large-scale personalized movie recommendation system using collaborative filtering and GPU-accelerated matrix factorization.
+
+**Highlights**
+- 47M+ user-item ratings
+- 54K+ active users
+- 17,770 movies
+- Test RMSE of 0.8135
+
+**Stack:** Python, PyTorch, NumPy, Pandas
+
+[![Repository](https://img.shields.io/badge/View%20Repository-2563EB?style=for-the-badge&logo=github)](https://github.com/SahilH2203/Netflix-Recommendation-System)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔍 Distorted Visual Sequence Recognition
+
+Deep learning system for recognizing alphanumeric sequences from noisy and heavily distorted images.
+
+**Highlights**
+- Convolutional Recurrent Neural Network
+- Bidirectional LSTM
+- CTC loss and sequence decoding
+- Extensive image augmentation
+
+**Stack:** Python, PyTorch, OpenCV, Computer Vision
+
+[![Repository](https://img.shields.io/badge/View%20Repository-2563EB?style=for-the-badge&logo=github)](https://github.com/SahilH2203/Distorted-Visual-Sequence-Pattern-Recognition-using-Deep-Learning)
+
+</td>
+<td width="50%" valign="top">
+
+### 🛰️ Satellite-Based Property Valuation
+
+Multimodal regression pipeline exploring the integration of satellite imagery and structured property attributes.
+
+**Highlights**
+- ResNet, EfficientNet and ConvNeXt
+- Mid-level and late-level fusion
+- Grad-CAM explainability
+- Tabular baseline R² of 0.8837
+
+**Stack:** Python, PyTorch, LightGBM, XGBoost
+
+[![Repository](https://img.shields.io/badge/View%20Repository-2563EB?style=for-the-badge&logo=github)](https://github.com/SahilH2203/Satellite-Imagery-Based-Property-Valuation)
+
+</td>
+</tr>
+</table>
+
+## 🛠️ Technical Arsenal
+
+<div align="center">
+
+**Programming Languages**
+
+<img src="https://skillicons.dev/icons?i=python,cpp,mysql&theme=dark" />
 
 **Machine Learning & Deep Learning**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" />
 
-**Backend, Databases & Tools**
+**Backend, Databases & Infrastructure**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+<img src="https://skillicons.dev/icons?i=postgres,docker,fastapi,gcp&theme=dark" />
 
-**Areas of Interest**
+**Development Tools**
 
-- Large Language Models and RAG
-- Information Retrieval and Semantic Search
-- Recommender Systems
-- Deep Learning and Applied Machine Learning
-- Algorithms and Software Engineering
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode&theme=dark" />
 
-## Competitive Programming
+</div>
 
-| Platform | Achievement |
-|----------|-------------|
-| Codeforces | Expert — Peak rating: 1654 |
-| CodeChef | 4 Star — Peak rating: 1827 |
-| Problem Solving | 1,200+ problems across multiple platforms |
+## 💡 Core Competencies
 
-## Connect with Me
+| Domain | Expertise |
+| :--- | :--- |
+| **LLMs & Applied AI** | RAG, Semantic Search, BM25, RRF, Cross-Encoder Reranking |
+| **Machine Learning** | Supervised Learning, Ensemble Models, Feature Engineering, Model Evaluation |
+| **Deep Learning** | CNNs, RNNs, LSTMs, Transformers, Transfer Learning |
+| **Recommender Systems** | Collaborative Filtering, Matrix Factorization, Ranking Metrics |
+| **Software Engineering** | Data Structures, Algorithms, APIs, SQL, Version Control |
 
-[GitHub](https://github.com/SahilH2203)
+## 🏆 Competitive Programming
 
-<!-- Add your LinkedIn, Codeforces, CodeChef and email links here -->
+<div align="center">
+
+| Platform | Achievement | Peak Rating |
+| :---: | :---: | :---: |
+| Codeforces | Expert | **1654** |
+| CodeChef | 4 Star | **1827** |
+| Problem Solving | 1200+ Problems | — |
+
+</div>
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SahilH2203&theme=github-compact&hide_border=true&area=true" />
+
+</div>
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<!-- Add your LinkedIn and email links here -->
+
+**Open to challenging opportunities in AI/ML and Software Engineering.**
+
+*Always curious. Always learning. Always building.*
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=100&section=footer"/>
